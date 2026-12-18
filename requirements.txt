@@ -1,4 +1,0 @@
-streamlit>=1.40,<2
-requests>=2.31
-pandas>=2.1
-altair>=5.0
